@@ -1,0 +1,85 @@
+{
+    "name": "blackcube/fileprovider",
+    "description": "File provider with prefix routing and image processing",
+    "keywords": [
+        "fileprovider",
+        "flysystem",
+        "filesystem",
+        "file-management",
+        "upload",
+        "image-processing",
+        "s3",
+        "minio",
+        "ftp",
+        "sftp",
+        "storage"
+    ],
+    "type": "library",
+    "license": "BSD-3-Clause",
+    "readme": "README.md",
+    "homepage": "https://github.com/blackcubeio/fileprovider",
+    "support": {
+        "issues": "https://github.com/blackcubeio/fileprovider/issues",
+        "source": "https://github.com/blackcubeio/fileprovider"
+    },
+    "authors": [
+        {
+            "name": "Philippe Gaultier",
+            "email": "philippe@blackcube.io"
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require": {
+        "php": "^8.2",
+        "ext-fileinfo": "*",
+        "blackcube/injector": "^1.0",
+        "league/flysystem": "^3.36",
+        "psr/log": "^3.0",
+        "yiisoft/aliases": "^3.1"
+    },
+    "require-dev": {
+        "codeception/codeception": "^5.3",
+        "codeception/module-asserts": "^3.3",
+        "intervention/image": "^3.11 || ^4.3",
+        "league/flysystem-aws-s3-v3": "^3.35",
+        "league/flysystem-ftp": "^3.36",
+        "league/flysystem-sftp-v3": "^3.36",
+        "phpcompatibility/php-compatibility": "^9.3",
+        "vlucas/phpdotenv": "^5.7",
+        "yiisoft/di": "^1.4",
+        "yiisoft/test-support": "^3.2"
+    },
+    "conflict": {
+        "intervention/image": "<3.11 || >=5.0"
+    },
+    "suggest": {
+        "blackcube/resumable": "Resumable.js upload actions (chunks, preview, delete) on the temporary store",
+        "league/flysystem-aws-s3-v3": "Required for S3/MinIO storage",
+        "league/flysystem-ftp": "Required for FTP storage",
+        "league/flysystem-sftp-v3": "Required for SFTP storage",
+        "intervention/image": "Required for image processors (resize, watermark, etc.)"
+    },
+    "autoload": {
+        "psr-4": {
+            "Blackcube\\FileProvider\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Blackcube\\FileProvider\\Tests\\": "tests"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-devel": "1.x-dev"
+        },
+        "config-plugin-file": "config/configuration.php"
+    },
+    "config": {
+        "sort-packages": true,
+        "platform": {
+            "php": "8.2"
+        }
+    }
+}
