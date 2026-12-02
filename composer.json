@@ -46,8 +46,8 @@
         "league/flysystem-ftp": "^3.36",
         "league/flysystem-sftp-v3": "^3.36",
         "phpcompatibility/php-compatibility": "^9.3",
-        "vlucas/phpdotenv": "^5.7",
-        "yiisoft/di": "^1.4",
+        "vlucas/phpdotenv": "^5.8",
+        "yiisoft/di": "^1.5",
         "yiisoft/test-support": "^3.2"
     },
     "conflict": {
