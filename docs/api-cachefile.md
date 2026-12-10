@@ -17,7 +17,7 @@ $cacheFile = new CacheFile(
 
 | Parameter | Type | Default | Description |
 |-----------|------|---------|-------------|
-| `$fileProvider` | `FileProvider` | — | FileProvider instance (required) |
+| `$fileProvider` | `FileProviderInterface` | — | FileProvider instance (required) |
 | `$aliases` | `Aliases` | — | Yii3 aliases instance (required) |
 | `$cachePath` | `?string` | `null` | Cache filesystem path alias |
 | `$cacheUrl` | `?string` | `null` | Cache URL alias |

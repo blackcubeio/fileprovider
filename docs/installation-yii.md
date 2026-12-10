@@ -44,9 +44,10 @@ return [
 
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
-| `filesystems` | `array` | `[]` | Map of alias => filesystem config |
+| `filesystems` | `array` | `@blfs` => local `@runtime/uploads`, `@bltmp` => local `@runtime/tmp` | Map of alias => filesystem config |
 | `filesystems.*.type` | `string` | — | `local`, `s3`, `ftp`, `sftp` |
-| `filesystems.*.path` | `string` | — | Root path (local) or bucket (s3) |
+| `filesystems.*.path` | `string` | — | Root path (local) |
+| `filesystems.*.bucket` | `string` | — | Bucket (s3) |
 | `defaultAlias` | `string` | `@blfs` | Default filesystem for non-prefixed paths |
 | `imageDriver` | `?string` | `null` | Force image driver (`gd`, `imagick`, `vips`) or `null` for auto-detect |
 | `tempAlias` | `string` | `@bltmp` | Temporary uploads alias |
