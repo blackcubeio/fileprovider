@@ -20,7 +20,7 @@ Any adapter option absent from this table (S3 `baseUrl`, `credentials`, `options
 
 | Method | Behaviour |
 |---|---|
-| `addFilesystem(string $alias, FlysystemProviderInterface $fs): self` | stores under the alias, overwrites silently (`:107-111`) |
+| `addFilesystem(string $alias, FlysystemProviderInterface $filesystem): self` | stores under the alias, overwrites silently (`:107-111`) |
 | `getFilesystem(string $alias): FlysystemProviderInterface` | `UnknownFilesystemException('Unknown filesystem alias: …')` when absent (`:116-122`) |
 | `hasFilesystem(string $alias): bool` | (`:127-130`) |
 | `getAliases(bool $withTmp = true): string[]` | registration order; `false` drops `tempAlias` (`:154-167`) |
