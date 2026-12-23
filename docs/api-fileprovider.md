@@ -448,7 +448,10 @@ $manager = ImageManagerFactory::create('gd');     // force GD
 $manager = ImageManagerFactory::create('imagick'); // force Imagick
 ```
 
-Returns `null` if no driver is available. Throws `InvalidArgumentException` for unknown driver names.
+Returns `null` when intervention/image is not installed or auto-detection finds no driver. Throws
+`InvalidArgumentException('Unknown driver: <name>')` for an unknown name, and
+`InvalidArgumentException('Driver "<name>" is not available')` when `vips`, `imagick` or `gd` is forced and its driver
+class is missing.
 
 ## Exceptions
 

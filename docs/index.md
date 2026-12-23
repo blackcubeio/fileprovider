@@ -27,8 +27,10 @@ Path prefixes (`@bltmp`, `@blfs`, `@blcdn`...) route operations to the right fil
 ## Prerequisites
 
 - PHP 8.2+
+- `ext-fileinfo`
 - `league/flysystem ^3.36`
 - `blackcube/injector ^2.0`
+- `psr/log ^3.0`
 - `yiisoft/aliases ^3.1`
 
 ### Optional dependencies

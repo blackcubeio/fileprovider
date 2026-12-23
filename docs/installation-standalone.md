@@ -41,15 +41,19 @@ $thumbnail = $provider->cover(200, 200)->read('@blfs/images/photo.jpg');
 
 ## Configure CacheFile
 
-CacheFile requires a cache directory (writable) and its public URL:
+CacheFile is reached only through `CacheFile::from()`, which resolves the instance with
+`Blackcube\Injector\Injector::get(CacheFile::class)`. Initialize `Injector` with a PSR-11 container that defines
+`CacheFile::class` with a cache directory (writable) and its public URL:
 
 ```php
 use Blackcube\FileProvider\CacheFile;
+use Blackcube\Injector\Injector;
 
-$cacheFile = new CacheFile(
-    fileProvider: $provider,
-    aliases: $aliases,
-    cachePath: '/var/www/public/assets',
-    cacheUrl: '/assets',
-);
+// $container resolves CacheFile::class as
+// new CacheFile(fileProvider: $provider, aliases: $aliases, cachePath: '/var/www/public/assets', cacheUrl: '/assets')
+Injector::init($container);
+
+echo CacheFile::from('@blfs/images/photo.jpg');
 ```
+
+An instance built with `new` has no path: its outputs are `''`.
