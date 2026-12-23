@@ -42,6 +42,12 @@ make test-unit
 make test
 ```
 
+## Related packages
+
+| Package | |
+|---|---|
+| [`@blackcube/fileprovider`](https://www.npmjs.com/package/@blackcube/fileprovider) ([GitHub](https://github.com/blackcubeio/nodejs-fileprovider)) | the same file provider for a Node application: filesystems under aliases, image processing, cached derived files |
+
 ## Documentation
 
 - [Overview & prerequisites](docs/index.md)

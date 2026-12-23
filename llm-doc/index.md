@@ -12,7 +12,7 @@
 | Images | `Image\ImageManagerFactory`, `Image\InterventionAdapter` (bridge between intervention/image 3.x and 4.x) |
 | Cache | `CacheFile` |
 | Exceptions | `Exception\UnknownFilesystemException`, `Exception\InvalidConfigurationException` (both extend `InvalidArgumentException`) |
-| Requires | PHP ^8.2, `ext-fileinfo`, `blackcube/injector` ^1.0, `league/flysystem` ^3.36, `psr/log` ^3.0, `yiisoft/aliases` ^3.1. Optional: `intervention/image` ^3.11 ‖ ^4.3 (processing; `<3.11 ‖ >=5.0` declared in `conflict`), `league/flysystem-aws-s3-v3` ^3.35 (S3 / MinIO), `league/flysystem-ftp` ^3.36, `league/flysystem-sftp-v3` ^3.36. Suggests `blackcube/resumable` (chunked uploads landing on the temp alias). |
+| Requires | PHP ^8.2, `ext-fileinfo`, `blackcube/injector` ^2.0, `league/flysystem` ^3.36, `psr/log` ^3.0, `yiisoft/aliases` ^3.1. Optional: `intervention/image` ^3.11 ‖ ^4.3 (processing; `<3.11 ‖ >=5.0` declared in `conflict`), `league/flysystem-aws-s3-v3` ^3.35 (S3 / MinIO), `league/flysystem-ftp` ^3.36, `league/flysystem-sftp-v3` ^3.36. Suggests `blackcube/resumable` (chunked uploads landing on the temp alias). |
 | Yii config | config-plugin: `config/common/params.php` (block `blackcube/fileprovider`), `config/common/di.php` (`FileProviderInterface`, `CacheFile`). |
 | License | BSD-3-Clause |
 

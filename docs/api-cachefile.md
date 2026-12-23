@@ -4,20 +4,24 @@ Fluent file/image helper with filesystem caching and deterministic filename gene
 
 ## Constructor
 
+The instance is defined in the container (`config/common/di.php`) and resolved by `CacheFile::from()` through
+`Injector::get(CacheFile::class)`; an instance built with `new` has no path.
+
 ```php
 use Blackcube\FileProvider\CacheFile;
 
-$cacheFile = new CacheFile(
-    fileProvider: $provider,
-    aliases: $aliases,
-    cachePath: '@assets',      // alias resolved to local cache directory
-    cacheUrl: '@assetsUrl',    // alias resolved to public URL base
-);
+CacheFile::class => [
+    'class' => CacheFile::class,
+    '__construct()' => [
+        'cachePath' => '@assets',      // alias resolved to local cache directory
+        'cacheUrl' => '@assetsUrl',    // alias resolved to public URL base
+    ],
+],
 ```
 
 | Parameter | Type | Default | Description |
 |-----------|------|---------|-------------|
-| `$fileProvider` | `FileProvider` | — | FileProvider instance (required) |
+| `$fileProvider` | `FileProviderInterface` | — | FileProvider instance (required) |
 | `$aliases` | `Aliases` | — | Yii3 aliases instance (required) |
 | `$cachePath` | `?string` | `null` | Cache filesystem path alias |
 | `$cacheUrl` | `?string` | `null` | Cache URL alias |
