@@ -28,7 +28,7 @@ Path prefixes (`@bltmp`, `@blfs`, `@blcdn`...) route operations to the right fil
 
 - PHP 8.2+
 - `league/flysystem ^3.36`
-- `blackcube/injector ^1.0`
+- `blackcube/injector ^2.0`
 - `yiisoft/aliases ^3.1`
 
 ### Optional dependencies
